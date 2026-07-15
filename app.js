@@ -3,3 +3,5 @@ console.log("Hello")
 function test () {
     console.log("Hello test")
 }
+
+const str = "amit"
